@@ -1,4 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=lorem-rss">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # Lorem RSS
+
+[![CI](https://github.com/hexlet-components/lorem-rss/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/lorem-rss/actions/workflows/nodeci.yml)
+[![Check](https://github.com/hexlet-components/lorem-rss/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/lorem-rss/actions/workflows/check.yml)
+
+</div>
+
+Команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=lorem-rss) поддерживает учебный форк проекта [mbertolacci/lorem-rss](https://github.com/mbertolacci/lorem-rss).
 
 Generates RSS feeds with content updated at regular intervals. I wrote this to answer a [question I asked on Stack Overflow](http://stackoverflow.com/questions/18202048/are-there-any-constantly-updating-rss-feed-services-to-use-for-testing-or-just).
 
